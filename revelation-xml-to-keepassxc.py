@@ -336,7 +336,7 @@ def main():
         return 0
 
     keys = output[0].keys()
-    with open(args.output_csv, 'wb') as outfile:
+    with open(args.output_csv, 'w', encoding='utf-8', newline='') as outfile:
         writer = csv.DictWriter(outfile, keys)
         writer.writeheader()
         writer.writerows(output)
